@@ -1,0 +1,15 @@
+# Основные настройки VEX-LOST-WORLD
+settings:
+  language: ru
+  debug: false
+  autosave-interval-seconds: 300
+
+story:
+  start-on-first-join: false
+  allow-replay: false
+  save-player-progress: true
+
+messages:
+  prefix: '&8[&2VEX&8] &r'
+  no-permission: '&cУ тебя недостаточно прав.'
+  player-only: '&cЭту команду может выполнить только игрок.'

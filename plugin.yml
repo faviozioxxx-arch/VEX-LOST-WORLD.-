@@ -1,0 +1,6 @@
+name: VEX-LOST-WORLD
+version: 1.0.0
+main: ru.vex.lostworld.VexLostWorld
+api-version: '1.21.11'
+author: VEX
+description: Story-driven adventure plugin.
