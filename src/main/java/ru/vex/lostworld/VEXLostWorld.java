@@ -49,7 +49,7 @@ public final class VEXLostWorld extends JavaPlugin implements CommandExecutor {
             sender.sendMessage("§2VEX: LOST WORLD §7— команды:");
             sender.sendMessage("§f/vex start §7— начать/присоединиться к истории");
             sender.sendMessage("§f/vex status §7— текущая глава и цель");
-            sender.sendMessage("§f/vex talk <elian|mira|archivist> <текст>");
+            sender.sendMessage("§f/talk <elian|mira|archivist> <текст>");
             sender.sendMessage("§f/vex choose <твой выбор>");
             sender.sendMessage("§f/vex admin chapter <1-8> §7— сменить главу");
             return true;
